@@ -11,7 +11,7 @@ Unified LLM API gateway built for AI coding agents (Claude Code, Codex CLI, Curs
 - **20 frontier models under one key**: Anthropic (Claude 5.6), OpenAI (GPT-6.3 Astra & GPT-6.2 Sol), Google (Gemini 4), DeepSeek (V4.1 Flash 1214 & V4 Pro), xAI (Grok 4.7), Moonshot (Kimi), Z.ai (GLM), Qwen, MiniMax, and StepFun.
 - **Native endpoints**: Direct Anthropic (`/v1/messages`) and OpenAI (`/v1/chat/completions`, `/v1/responses`) compatibility.
 - **Direct prompt cache passthrough**: Cache reads and writes pass through untouched and appear in response usage and console logs.
-- **Simple USD billing**: 0% credit fee, $1.00 free trial on signup, credits never expire, USDT/USDC top-ups across 11 networks (first top-up of $10+ gets +10% bonus).
+- **Simple USD billing**: 0% credit fee, $1.00 free trial on signup, credits never expire. Pay by Visa/Mastercard, Apple Pay, Google Pay, UPI, Pix, PayPay, KakaoPay, and local wallets ($10–$100 packs), or USDT/USDC across 11 networks (+10% bonus on first $10+ crypto top-up).
 
 ### Quick setup (Claude Code)
 ```bash
